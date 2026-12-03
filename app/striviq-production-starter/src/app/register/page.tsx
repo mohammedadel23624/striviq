@@ -1,0 +1,6 @@
+"use client";
+import Link from "next/link";
+import { Activity, ArrowRight } from "lucide-react";
+export default function RegisterPage(){
+ return <main className="min-h-screen grid place-items-center px-5 py-12"><section className="w-full max-w-md rounded-3xl border border-white/10 bg-white/[.035] p-7 md:p-9"><Link href="/" className="mb-9 flex items-center gap-3"><span className="grid h-11 w-11 place-items-center rounded-xl" style={{background:"var(--accent)",color:"#0b0d0f"}}><Activity/></span><b className="tracking-[.2em]">STRIVIQ</b></Link><p className="text-xs font-semibold tracking-[.18em]" style={{color:"var(--accent)"}}>CLIENT ACCESS</p><h1 className="mt-2 text-3xl font-semibold">Your coach creates your account</h1><p className="mt-3 text-sm leading-6" style={{color:"var(--muted)"}}>You do not need Gmail or an email address to register. Ask your coach for your STRIVIQ username and password, then sign in below.</p><Link href="/login" className="mt-7 flex items-center justify-center gap-2 rounded-xl px-4 py-3 font-semibold" style={{background:"var(--accent)",color:"#0b0d0f"}}>Go to sign in <ArrowRight size={17}/></Link></section></main>;
+}
